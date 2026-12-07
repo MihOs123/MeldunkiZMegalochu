@@ -8,8 +8,6 @@
 	- insynuować że krwawy księżyć jest tym co próbuje bronić świat przed zmiennokształtną inwazja - pojawił się w podobnym czasie
 	- zasiać ziarno niezaufania do dobrego księżyca
 	- zdobyć zaufanie poprzez danie ekstra klucza +1 klucz dabljuz
-
-wiktoria pomaga zamordowac arcykaplana gastakaru i wstaic w sekrecie petra na jego miejsce?
 ### Karolina / Julka
 - Julka ma sen nasłany od Przyjaznego Księżyca
 	- Wysoka, wilgotna jaskinia z otworem na niebo.
@@ -31,7 +29,7 @@ wiktoria pomaga zamordowac arcykaplana gastakaru i wstaic w sekrecie petra na je
 	- bez kanarkow bedzie ciezko w huj, ciagle zermanie beda wyłazic z podziemi moze nawet sie zrobi lowkey powstanie zermanskie pogrom typeshit
 	- ALBO może zaczna uciekac do lochu i to będzie nastepna sesja już taka normalna ze wszystkimi juz ten wyscig do portalu
 
-### Ligoda / Targon
+### Ligoda / Targon / WIka
 
 
 
@@ -44,7 +42,7 @@ wiktoria pomaga zamordowac arcykaplana gastakaru i wstaic w sekrecie petra na je
 - przy okazji tropienie złydnych ?????
 
 
-
+wiktoria pomaga zamordowac arcykaplana gastakaru i wstaic w sekrecie petra na jego miejsce?
 
 
 
