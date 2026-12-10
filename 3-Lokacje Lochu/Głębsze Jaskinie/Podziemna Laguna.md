@@ -21,6 +21,7 @@ Podziemna rzeka wpływa tutaj do przyjemnej laguny. Przyjemna rzeka płynie tak�
 		- Niepospolity za 6
 		- Rzadki za 12
 	- Mówi że jest tutaj dużo duszków w tych jaskiniach, znajdzcie jak najwięcej to dam wam nagrode hehe ! Konkurs kto jest najfajniejszym z duszków !!1!
+	- Jest zapłakany
 
 **Komora na Boczku** - nieduża, sucha komora na poboczu laguny
 - Jest sucha, na jej suficie żyją świecące żyjątka.
