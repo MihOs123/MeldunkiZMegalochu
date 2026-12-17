@@ -27,3 +27,6 @@ Zermańskie Niedorodki
 - grupka malych ulungow, 1 ulung = 1 hp obszarowy ich od razu zabija
 Zermańska Abominacja
 - wielka bestyja co wolno chodzi i obszarowo bije jak chodzi tez i jest tanky
+
+# NOTATKI
+maja klucz z okregiem - od ksiezyca i ten z sierpem ksiezyca
