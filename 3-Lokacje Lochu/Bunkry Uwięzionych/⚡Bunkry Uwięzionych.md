@@ -28,7 +28,7 @@ Jeszcze nieodkryte:
 - 1, 3 ♠PIK
 - 1-7 ♣TREFL
 - 1-5, 7 ♥KIER
-- 2-7 ♦KARO
+- 3-7 ♦KARO
 - Król Pików -> Objaw Bezkosta (WIP)
 
 **Niestabilność**:
