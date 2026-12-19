@@ -5,6 +5,7 @@
 - hepstein informuje ich że musi opuścić miasto, wielu jego niewolników zostało zmienionych w zmiennokształtnych, mówi to co wie o zmiennokształtnych (sporo)(sam jest zmiennokształny)
 
 - garfug objawia się w bardziej szlachetnej formie, mówi że ma już całkiem dużo siły i że jego chłopcy kończą budować sprzęt oblężniczy 
+	- Może jakaś wizja
 - garfug informuje że Petro Wielki próbował się z nim skontaktować
 - Wysyła więc drużynę do gastakaru żeby sobie z nim porozmawiali.
 - W gastakarze skrząta się dużo więcej nieumarłych, budują mury, kują zbroje

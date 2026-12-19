@@ -11,6 +11,8 @@
 - chwile zajmie ładunek to mogą porozmawiac czy cos
 - iryna się zmywa, oni idą do gastakaru
 
+Polina Fasenko
+
 - w gastakarze wita ich kapłan, mówi o atakach.
 - po gastakarze kręcą się nieumarli, robią różne jakieś robótki
 - kapłan także nalega żeby witkoria została, targon i ligoda idą tropić
@@ -29,11 +31,21 @@
 - widzą smoki kierujące się z zachodu
 
 
-nie pamietam ile maja kluczy, jeżeli dwa to jeden muszą tutaj dostać
+
 nie wiem gdzie umieścic token króla smoków, moze na poczatku ostatniej sesji.
 
 
+# Notatki
 
+targon ugadał się z driadami ze moze do nich uciec
+
+ligoda i targon chyba spierdalają stąd i huj olewają to miasto
+- wyrzucają kamienie udając że umierają fingują swoją śmierć
+- wiktoria sie domysla co sie dzieje i nic nie robi
+- ligoda wylewa w "miejscu smierci" bukłaki ze szlamem, zostawia głowe zmiennokształtnego, zostawia odciety palec potwora i zaciera ślady
+- idą sami na przygode jako wolni ludzie
+
+wika miałą showcase golizny kościastej petro
 
 
 
