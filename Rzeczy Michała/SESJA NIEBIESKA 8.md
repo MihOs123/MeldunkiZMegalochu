@@ -12,6 +12,31 @@
 - Wielki Petro informuje na czym stoi - ma armie nieumarłych i przejął gastakar. Oferte ma prostą: Armia Garfuga zrównałaby gastakar z ziemią, ale petro by w tej bitwie nie zginął a za to wielu złydnych by zginęło.
 - Petro oferuje pakt nieagresji i nie wchodzenia sobie w droge. Gastakar pozostanie niezależny a Inwazja złydnych nie będzie miała utrudnień od Petro.
 
+- garfug ostrzega że blata jest blisko - trzeba wejść do lochu i odpalić portal
+- garfug odblokowuje kubie pełny wgląd na mapę lochu
+- portal będzie nieopodal miejsca w którym wejdą, potem zniknie i będą łazić aż się nie pojawi 1/20 szansa (albo wczesniej jak mi sie znudzi)
+- portal wymaga oleum do opalenia, poza tym mają wszystko
+
+- przybywają do splotu prawdopodobieństwa bez większych problemów
+
+Notatki
+- tarzan researchuje pieczętowanie, daje sobie nawet perk (do uwzględnienia podczas epilogu jak kogoś zapieczętuje)
+
+
+Kuba
+- Wskakuje do studni z molohem i garfugiem. Ostatnie myśli "Byle przetrwać na szczycie"
+Tarzan
+- Wskakuje do studni sam, bez wojny, bez garfuga, bez pierścienia na palec stopy. "Chce zostać bogiem / Miłość do Stanisława"
+Supcio
+- Wskakuje do studni sam, bez wojny, bez garfuga, bez kluczy. "Czekam na niebowzięcie"
+Mag Mariusz
+- Wsakakuje sam "Kurwa nie wiem"
+
+
+
+
+
+
 
 
 
